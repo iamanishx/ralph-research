@@ -1,0 +1,3 @@
+id	status	priority	task	acceptance	notes
+T001	pending	high	Append LOOP_SMOKE_DONE entry to journal.md	grep -q "LOOP_SMOKE_DONE" journal.md	Quick smoke test for one task cycle.
+T002	pending	medium	Create a LOOP_READY file with one short line	test -f LOOP_READY	Confirms the loop can create files.
